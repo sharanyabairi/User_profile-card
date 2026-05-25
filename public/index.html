@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <h1>Profile Card Generator</h1>
+      </section>
+
+      <section class="workspace">
+        <form id="profile-form" class="panel form-panel">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Avery Chen" required />
+          </div>
+
+          <div class="field">
+            <label for="bio">Bio</label>
+            <textarea id="bio" name="bio" rows="5" placeholder="Product designer focused on clear, useful interfaces."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="imageUrl">Image URL</label>
+            <input id="imageUrl" name="imageUrl" type="url" placeholder="https://example.com/photo.jpg" />
+          </div>
+
+          <div class="field">
+            <label for="imageFile">Upload image</label>
+            <input id="imageFile" name="imageFile" type="file" accept="image/*" />
+          </div>
+
+          <button type="submit">Create profile card</button>
+          <p id="status" class="status" aria-live="polite"></p>
+        </form>
+
+        <section class="panel preview-panel" aria-live="polite">
+          <div class="preview-header">
+            <span>Preview</span>
+          </div>
+          <article id="profile-card" class="profile-card empty">
+            <div class="avatar avatar-fallback">AC</div>
+            <div>
+              <h2>Your card will appear here</h2>
+              <p>Submit the form to render a formatted profile card.</p>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
